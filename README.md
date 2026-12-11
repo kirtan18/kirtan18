@@ -38,7 +38,11 @@ const kirtan = {
 
 <br/>
 
-<img width="100%" src="./assets/sec-ai.svg" alt="01 — AI Work" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/sec-ai.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/sec-ai-light.svg" />
+  <img width="100%" src="./assets/sec-ai-light.svg" alt="01 — AI Work" />
+</picture>
 
 <p align="center">
   <a href="https://kirtanprajapati.vercel.app/#ai"><img width="49%" src="./assets/card-rag.svg" alt="RAG Compliance Chatbot (team)" /></a>
@@ -53,13 +57,21 @@ const kirtan = {
 
 <br/>
 
-<img width="100%" src="./assets/sec-exp.svg" alt="02 — Experience" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/sec-exp.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/sec-exp-light.svg" />
+  <img width="100%" src="./assets/sec-exp-light.svg" alt="02 — Experience" />
+</picture>
 
 <img width="100%" src="./assets/timeline.svg" alt="Software Engineer at ZURU Tech (Apr 2023 – present), Software Engineer Intern at ZURU Tech (Jan – Mar 2023), B.E. Information Technology at Saffrony Institute of Technology (2019 – 2023, CGPA 9.3)" />
 
 <br/>
 
-<img width="100%" src="./assets/sec-stack.svg" alt="03 — Tech Stack" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/sec-stack.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/sec-stack-light.svg" />
+  <img width="100%" src="./assets/sec-stack-light.svg" alt="03 — Tech Stack" />
+</picture>
 
 <table align="center">
   <tr>
@@ -100,7 +112,11 @@ const kirtan = {
 
 <br/>
 
-<img width="100%" src="./assets/sec-stats.svg" alt="04 — GitHub &amp; Coding Stats" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/sec-stats.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/sec-stats-light.svg" />
+  <img width="100%" src="./assets/sec-stats-light.svg" alt="04 — GitHub &amp; Coding Stats" />
+</picture>
 
 <p align="center">
   <img width="32%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=kirtan18&theme=tokyonight" alt="GitHub stats" />
