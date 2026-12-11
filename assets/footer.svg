@@ -1,7 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="90" viewBox="0 0 1200 90" role="img" aria-label="Thanks for visiting">
-  <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#ff4fd8"/><stop offset=".5" stop-color="#8b5cff"/><stop offset="1" stop-color="#3cf0ff"/></linearGradient></defs>
-  <path d="M0 40 C 200 10, 400 70, 600 40 S 1000 10, 1200 40 V90 H0 Z" fill="url(#g)" opacity=".85">
-    <animate attributeName="d" dur="9s" repeatCount="indefinite" values="M0 40 C 200 10, 400 70, 600 40 S 1000 10, 1200 40 V90 H0 Z;M0 40 C 200 70, 400 10, 600 40 S 1000 70, 1200 40 V90 H0 Z;M0 40 C 200 10, 400 70, 600 40 S 1000 10, 1200 40 V90 H0 Z"/>
-  </path>
-  <text x="600" y="76" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="15" letter-spacing="4" fill="#ffffff">THANKS FOR VISITING ✦</text>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="120" viewBox="0 0 1200 120" role="img" aria-label="Thanks for visiting"><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#ff4fd8"/><stop offset=".5" stop-color="#8b5cff"/><stop offset="1" stop-color="#3cf0ff"/></linearGradient></defs>
+<path d="M0 50 C 200 20, 400 80, 600 50 S 1000 20, 1200 50 V120 H0 Z" fill="url(#g)" opacity=".9">
+<animate attributeName="d" dur="9s" repeatCount="indefinite" values="M0 50 C 200 20, 400 80, 600 50 S 1000 20, 1200 50 V120 H0 Z;M0 50 C 200 80, 400 20, 600 50 S 1000 80, 1200 50 V120 H0 Z;M0 50 C 200 20, 400 80, 600 50 S 1000 20, 1200 50 V120 H0 Z"/></path>
+<path d="M0 70 C 250 45, 450 95, 650 70 S 1000 45, 1200 70 V120 H0 Z" fill="#0a0c14" opacity=".35">
+<animate attributeName="d" dur="12s" repeatCount="indefinite" values="M0 70 C 250 45, 450 95, 650 70 S 1000 45, 1200 70 V120 H0 Z;M0 70 C 250 95, 450 45, 650 70 S 1000 95, 1200 70 V120 H0 Z;M0 70 C 250 45, 450 95, 650 70 S 1000 45, 1200 70 V120 H0 Z"/></path>
+<text x="600" y="100" text-anchor="middle" font-family="Consolas, 'SF Mono', Menlo, 'Courier New', monospace" font-size="15" letter-spacing="5" fill="#fff">THANKS FOR VISITING  ✦  LET'S BUILD SOMETHING SMART</text></svg>

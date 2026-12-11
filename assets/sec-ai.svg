@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="74" viewBox="0 0 1200 74" role="img" aria-label="AI Work"><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#3cf0ff"/><stop offset=".5" stop-color="#8b5cff"/><stop offset="1" stop-color="#ff4fd8"/></linearGradient></defs>
+<text x="0" y="34" font-family="Consolas, 'SF Mono', Menlo, 'Courier New', monospace" font-size="15" fill="#3cf0ff" letter-spacing="2">01</text>
+<text x="44" y="36" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="30" font-weight="800" fill="#e8ecf8">AI Work</text>
+<text x="0" y="62" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#8b93b0">Retrieval, Model Context Protocol and evaluation — the work I'm proudest of.</text>
+<rect x="900" y="28" width="300" height="2" rx="1" fill="url(#g)" opacity=".7"/></svg>

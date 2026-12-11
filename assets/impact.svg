@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="150" viewBox="0 0 1200 150" role="img" aria-label="4+ years, 4,000+ live users, 30% cloud cost cut, 800+ LeetCode, CodeChef global rank 302"><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#3cf0ff"/><stop offset=".5" stop-color="#8b5cff"/><stop offset="1" stop-color="#ff4fd8"/></linearGradient></defs><g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="0.00s" dur=".6s" fill="freeze"/>
+<rect x="0.0" y="10" width="224" height="130" rx="16" fill="#11141f" stroke="#262b40"/>
+<rect x="0.0" y="10" width="224" height="4" rx="2" fill="#3cf0ff"/>
+<text x="112.0" y="82" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="44" font-weight="800" fill="#3cf0ff" text-anchor="middle">4+</text>
+<text x="112.0" y="114" font-family="Consolas, 'SF Mono', Menlo, 'Courier New', monospace" font-size="12.5" fill="#8b93b0" text-anchor="middle" letter-spacing="1.6">YEARS SHIPPING</text></g><g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="0.15s" dur=".6s" fill="freeze"/>
+<rect x="244.0" y="10" width="224" height="130" rx="16" fill="#11141f" stroke="#262b40"/>
+<rect x="244.0" y="10" width="224" height="4" rx="2" fill="#8b5cff"/>
+<text x="356.0" y="82" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="44" font-weight="800" fill="#8b5cff" text-anchor="middle">4,000+</text>
+<text x="356.0" y="114" font-family="Consolas, 'SF Mono', Menlo, 'Courier New', monospace" font-size="12.5" fill="#8b93b0" text-anchor="middle" letter-spacing="1.6">LIVE USERS SERVED</text></g><g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="0.30s" dur=".6s" fill="freeze"/>
+<rect x="488.0" y="10" width="224" height="130" rx="16" fill="#11141f" stroke="#262b40"/>
+<rect x="488.0" y="10" width="224" height="4" rx="2" fill="#ff4fd8"/>
+<text x="600.0" y="82" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="44" font-weight="800" fill="#ff4fd8" text-anchor="middle">30%</text>
+<text x="600.0" y="114" font-family="Consolas, 'SF Mono', Menlo, 'Courier New', monospace" font-size="12.5" fill="#8b93b0" text-anchor="middle" letter-spacing="1.6">CLOUD COST CUT</text></g><g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="0.45s" dur=".6s" fill="freeze"/>
+<rect x="732.0" y="10" width="224" height="130" rx="16" fill="#11141f" stroke="#262b40"/>
+<rect x="732.0" y="10" width="224" height="4" rx="2" fill="#ffb84d"/>
+<text x="844.0" y="82" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="44" font-weight="800" fill="#ffb84d" text-anchor="middle">800+</text>
+<text x="844.0" y="114" font-family="Consolas, 'SF Mono', Menlo, 'Courier New', monospace" font-size="12.5" fill="#8b93b0" text-anchor="middle" letter-spacing="1.6">LEETCODE SOLVED</text></g><g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="0.60s" dur=".6s" fill="freeze"/>
+<rect x="976.0" y="10" width="224" height="130" rx="16" fill="#11141f" stroke="#262b40"/>
+<rect x="976.0" y="10" width="224" height="4" rx="2" fill="#b6ff5c"/>
+<text x="1088.0" y="82" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="44" font-weight="800" fill="#b6ff5c" text-anchor="middle">#302</text>
+<text x="1088.0" y="114" font-family="Consolas, 'SF Mono', Menlo, 'Courier New', monospace" font-size="12.5" fill="#8b93b0" text-anchor="middle" letter-spacing="1.6">CODECHEF GLOBAL</text></g></svg>
