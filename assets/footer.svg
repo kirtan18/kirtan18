@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="90" viewBox="0 0 1200 90" role="img" aria-label="Thanks for visiting">
+  <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#ff4fd8"/><stop offset=".5" stop-color="#8b5cff"/><stop offset="1" stop-color="#3cf0ff"/></linearGradient></defs>
+  <path d="M0 40 C 200 10, 400 70, 600 40 S 1000 10, 1200 40 V90 H0 Z" fill="url(#g)" opacity=".85">
+    <animate attributeName="d" dur="9s" repeatCount="indefinite" values="M0 40 C 200 10, 400 70, 600 40 S 1000 10, 1200 40 V90 H0 Z;M0 40 C 200 70, 400 10, 600 40 S 1000 70, 1200 40 V90 H0 Z;M0 40 C 200 10, 400 70, 600 40 S 1000 10, 1200 40 V90 H0 Z"/>
+  </path>
+  <text x="600" y="76" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="15" letter-spacing="4" fill="#ffffff">THANKS FOR VISITING ✦</text>
+</svg>

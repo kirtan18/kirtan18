@@ -1,6 +1,6 @@
 <!-- ═══════════════════════════ HEADER ═══════════════════════════ -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:3cf0ff,50:8b5cff,100:ff4fd8&height=200&section=header&text=Kirtan%20Prajapati&fontSize=56&fontColor=ffffff&fontAlignY=36&desc=AI%20%26%20Full%20Stack%20Software%20Engineer%20%40%20ZURU%20Tech&descSize=18&descAlignY=58&animation=fadeIn" alt="Kirtan Prajapati" />
+  <img width="100%" src="./assets/header.svg" alt="Kirtan Prajapati — AI &amp; Full Stack Software Engineer" />
 </p>
 
 <p align="center">
@@ -35,7 +35,7 @@ const kirtan = {
   stack:       ["Node.js", "TypeScript", "React", "PostgreSQL", "AWS"],
   impact:      "Services used by 4,000+ live users",
   currently:   "Building AI features for a building-code compliance platform",
-  funFact:     "500+ DSA problems solved across LeetCode, GFG & Codeforces",
+  funFact:     "800+ problems solved on LeetCode, plus GFG & Codeforces",
 };
 ```
 
@@ -106,10 +106,6 @@ const kirtan = {
   <img src="https://streak-stats.demolab.com?user=kirtan18&theme=tokyonight&hide_border=true&background=0D1117&ring=8b5cff&fire=ff4fd8&currStreakLabel=3cf0ff" alt="GitHub streak" />
 </p>
 
-<p align="center">
-  <img width="95%" src="https://ghchart.rshah.org/8b5cff/kirtan18" alt="Contribution chart" />
-</p>
-
 ---
 
 ## 🧩 Problem Solving
@@ -127,5 +123,5 @@ const kirtan = {
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:ff4fd8,50:8b5cff,100:3cf0ff&height=110&section=footer" alt="footer" />
+  <img width="100%" src="./assets/footer.svg" alt="Thanks for visiting" />
 </p>
