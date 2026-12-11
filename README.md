@@ -103,10 +103,6 @@ const kirtan = {
 <img width="100%" src="./assets/sec-stats.svg" alt="04 — GitHub &amp; Coding Stats" />
 
 <p align="center">
-  <img width="98%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=kirtan18&theme=tokyonight" alt="Profile details" />
-</p>
-
-<p align="center">
   <img width="32%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=kirtan18&theme=tokyonight" alt="GitHub stats" />
   <img width="32%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=kirtan18&theme=tokyonight" alt="Repos per language" />
   <img width="32%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=kirtan18&theme=tokyonight" alt="Most commit language" />
